@@ -9,13 +9,18 @@
   },
   "dependencies": {
     "@sap/cds": "^7",
+    "@sap/cds-hana": "^2",
+    "@sap/xssec": "^4.13.0",
     "express": "^4"
   },
   "devDependencies": {
-    "@sap/cds-dk": "^7"
+    "@sap/cds-dk": "^7.9.10"
   },
   "cds": {
     "requires": {
+      "auth": {
+        "kind": "mocked"
+      },
       "db": {
         "kind": "sql"
       },
